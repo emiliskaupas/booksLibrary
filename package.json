@@ -1,0 +1,20 @@
+{
+  "name": "books-app",
+  "version": "1.0.0",
+  "description": "Book management application",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run start:server\" \"npm run start:client\"",
+    "start:server": "cd books.Server && dotnet run",
+    "start:client": "cd books.client && npm start"
+  },
+  "keywords": [
+    "books",
+    "reading",
+    "library"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+  }
+}
